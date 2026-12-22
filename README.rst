@@ -1,7 +1,16 @@
 saints-xctf-auth
 ================
 
-.. image:: https://img.shields.io/badge/Maintained-Yes-brightgreen?style=for-the-badge
+.. image:: https://img.shields.io/badge/Maintained-No-red?style=for-the-badge
+   :alt: Maintained Label
+.. image:: https://img.shields.io/badge/Deprecated-Yes-lightgray?style=for-the-badge
+   :alt: Deprecated Label
+.. image:: https://img.shields.io/badge/Archived-Yes-lightgray?style=for-the-badge
+   :alt: Archived Label
+
+..
+
+    ⚠️ Code moved to `saints-xctf <https://github.com/AJarombek/saints-xctf>`_
 
 Overview
 --------
